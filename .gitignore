@@ -18,11 +18,6 @@ logs/*.log
 logs/streamlit*.log
 outputs/warehouse/*.duckdb
 
-# Regenerable data layers
-data/bronze/*.csv
-data/silver/*.csv
-data/gold/*.csv
-
 # Portfolio evidence that should remain visible in the repository
 !outputs/reports/*.csv
 !outputs/reports/*.json

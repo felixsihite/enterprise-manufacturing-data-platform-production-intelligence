@@ -1,0 +1,2 @@
+pipeline_run_id,generated_at_utc,total_machine_observations,machine_failure_count,machine_failure_rate_pct,total_failure_mode_flags,unique_products,product_type_count,avg_air_temperature_k,avg_process_temperature_k,avg_rotational_speed_rpm,avg_torque_nm,avg_tool_wear_min,high_operating_risk_count,advisory_record_count,data_quality_score,pipeline_status
+RUN-20260709T105056Z,2026-07-09T10:50:56+00:00,10000,339,3.39,373,10000,3,300.005,310.006,1538.776,39.987,107.951,58,27,100.0,success

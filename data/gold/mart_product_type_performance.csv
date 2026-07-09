@@ -1,0 +1,4 @@
+product_quality_type,product_type_name,portfolio_segment,observations,machine_failure_count,avg_air_temperature_k,avg_process_temperature_k,avg_rotational_speed_rpm,avg_torque_nm,avg_tool_wear_min,high_operating_risk_count,advisory_record_count,machine_failure_rate_pct
+H,High quality variant,Premium product segment,1003,21,299.867,309.926,1538.148,39.838,107.42,1,5,2.0937
+L,Low quality variant,Volume product segment,6000,235,300.016,310.012,1539.469,39.997,108.379,47,16,3.9167
+M,Medium quality variant,Standard product segment,2997,83,300.029,310.019,1537.599,40.017,107.272,10,6,2.7694

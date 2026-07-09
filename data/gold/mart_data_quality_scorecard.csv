@@ -1,0 +1,40 @@
+check_id,pipeline_run_id,layer,check_name,severity,status,expected_value,actual_value,failed_row_count,details,checked_at_utc,is_blocking_failure,is_advisory_warning
+RAW_ROW_COUNT,RUN-20260709T105056Z,raw,Raw row count validation,BLOCKING,PASS,10000,10000,0,,2026-07-09T10:50:56+00:00,0,0
+RAW_COLUMN_COUNT,RUN-20260709T105056Z,raw,Raw column count validation,BLOCKING,PASS,14,14,0,,2026-07-09T10:50:56+00:00,0,0
+RAW_SCHEMA,RUN-20260709T105056Z,raw,Raw schema validation,BLOCKING,PASS,"UDI, Product ID, Type, Air temperature [K], Process temperature [K], Rotational speed [rpm], Torque [Nm], Tool wear [min], Machine failure, TWF, HDF, PWF, OSF, RNF","UDI, Product ID, Type, Air temperature [K], Process temperature [K], Rotational speed [rpm], Torque [Nm], Tool wear [min], Machine failure, TWF, HDF, PWF, OSF, RNF",0,,2026-07-09T10:50:56+00:00,0,0
+RAW_MISSING_VALUES,RUN-20260709T105056Z,raw,Missing value audit,BLOCKING,PASS,0 missing values,0,0,,2026-07-09T10:50:56+00:00,0,0
+RAW_DUPLICATE_ROWS,RUN-20260709T105056Z,raw,Duplicate row audit,BLOCKING,PASS,0 duplicate rows,0,0,,2026-07-09T10:50:56+00:00,0,0
+RAW_UDI_UNIQUE,RUN-20260709T105056Z,raw,UDI uniqueness and non-null check,BLOCKING,PASS,non-null and unique,nulls=0; duplicate_keys=0,0,,2026-07-09T10:50:56+00:00,0,0
+RAW_PRODUCT_ID_UNIQUE,RUN-20260709T105056Z,raw,Product ID uniqueness and non-null check,BLOCKING,PASS,non-null and unique,nulls=0; duplicate_keys=0,0,,2026-07-09T10:50:56+00:00,0,0
+RAW_TYPE_DOMAIN,RUN-20260709T105056Z,raw,Product type category validation,BLOCKING,PASS,"L, M, H","H, L, M",0,,2026-07-09T10:50:56+00:00,0,0
+RAW_RANGE_AIR_TEMPERATURE_K,RUN-20260709T105056Z,raw,Air temperature [K] numeric range validation,BLOCKING,PASS,295.0 to 305.0,295.3 to 304.5,0,,2026-07-09T10:50:56+00:00,0,0
+RAW_RANGE_PROCESS_TEMPERATURE_K,RUN-20260709T105056Z,raw,Process temperature [K] numeric range validation,BLOCKING,PASS,305.0 to 314.0,305.7 to 313.8,0,,2026-07-09T10:50:56+00:00,0,0
+RAW_RANGE_ROTATIONAL_SPEED_RPM,RUN-20260709T105056Z,raw,Rotational speed [rpm] numeric range validation,BLOCKING,PASS,1000 to 3000,1168 to 2886,0,,2026-07-09T10:50:56+00:00,0,0
+RAW_RANGE_TORQUE_NM,RUN-20260709T105056Z,raw,Torque [Nm] numeric range validation,BLOCKING,PASS,0.0 to 80.0,3.8 to 76.6,0,,2026-07-09T10:50:56+00:00,0,0
+RAW_RANGE_TOOL_WEAR_MIN,RUN-20260709T105056Z,raw,Tool wear [min] numeric range validation,BLOCKING,PASS,0 to 260,0 to 253,0,,2026-07-09T10:50:56+00:00,0,0
+RAW_BINARY_MACHINE_FAILURE,RUN-20260709T105056Z,raw,Machine failure binary flag validation,BLOCKING,PASS,0 or 1,"0, 1",0,,2026-07-09T10:50:56+00:00,0,0
+RAW_BINARY_TWF,RUN-20260709T105056Z,raw,TWF binary flag validation,BLOCKING,PASS,0 or 1,"0, 1",0,,2026-07-09T10:50:56+00:00,0,0
+RAW_BINARY_HDF,RUN-20260709T105056Z,raw,HDF binary flag validation,BLOCKING,PASS,0 or 1,"0, 1",0,,2026-07-09T10:50:56+00:00,0,0
+RAW_BINARY_PWF,RUN-20260709T105056Z,raw,PWF binary flag validation,BLOCKING,PASS,0 or 1,"0, 1",0,,2026-07-09T10:50:56+00:00,0,0
+RAW_BINARY_OSF,RUN-20260709T105056Z,raw,OSF binary flag validation,BLOCKING,PASS,0 or 1,"0, 1",0,,2026-07-09T10:50:56+00:00,0,0
+RAW_BINARY_RNF,RUN-20260709T105056Z,raw,RNF binary flag validation,BLOCKING,PASS,0 or 1,"0, 1",0,,2026-07-09T10:50:56+00:00,0,0
+RAW_FAILURE_DISTRIBUTION,RUN-20260709T105056Z,raw,Machine failure distribution check,BLOCKING,PASS,2% to 5%,3.3900%,0,Expected range reflects the published AI4I low-failure distribution.,2026-07-09T10:50:56+00:00,0,0
+RAW_FAILURE_MODE_CONSISTENCY,RUN-20260709T105056Z,raw,Failure-mode consistency audit,ADVISORY,WARN,Machine failure aligned with at least one failure-mode flag,27 advisory exceptions,27,Logged as advisory because the source dataset contains documented target and failure-mode indicators that should not be rewritten in raw.,2026-07-09T10:50:56+00:00,0,1
+SILVER_ROW_RECONCILIATION,RUN-20260709T105056Z,silver,Bronze to silver row count reconciliation,BLOCKING,PASS,10000,10000,0,,2026-07-09T10:50:56+00:00,0,0
+SILVER_ENGINEERED_COLUMNS,RUN-20260709T105056Z,silver,Required engineered column availability,BLOCKING,PASS,"temperature_difference_k, mechanical_power_w, failure_mode_count, has_failure_mode_flag, thermal_stress_band, torque_band, speed_band, tool_wear_band, operating_risk_band, product_type_failure_rate, production_sequence_group, dq_record_status",all required columns available,0,,2026-07-09T10:50:56+00:00,0,0
+SILVER_ENGINEERED_NULLS,RUN-20260709T105056Z,silver,Engineered field null audit,BLOCKING,PASS,0 null engineered values,0,0,,2026-07-09T10:50:56+00:00,0,0
+SILVER_RECORD_ID_UNIQUE,RUN-20260709T105056Z,silver,Silver production record uniqueness,BLOCKING,PASS,unique production_record_id,0 duplicate keys,0,,2026-07-09T10:50:56+00:00,0,0
+SILVER_BINARY_MACHINE_FAILURE_FLAG,RUN-20260709T105056Z,silver,machine_failure_flag binary flag validation,BLOCKING,PASS,0 or 1,"0, 1",0,,2026-07-09T10:50:56+00:00,0,0
+SILVER_BINARY_TWF_FLAG,RUN-20260709T105056Z,silver,twf_flag binary flag validation,BLOCKING,PASS,0 or 1,"0, 1",0,,2026-07-09T10:50:56+00:00,0,0
+SILVER_BINARY_HDF_FLAG,RUN-20260709T105056Z,silver,hdf_flag binary flag validation,BLOCKING,PASS,0 or 1,"0, 1",0,,2026-07-09T10:50:56+00:00,0,0
+SILVER_BINARY_PWF_FLAG,RUN-20260709T105056Z,silver,pwf_flag binary flag validation,BLOCKING,PASS,0 or 1,"0, 1",0,,2026-07-09T10:50:56+00:00,0,0
+SILVER_BINARY_OSF_FLAG,RUN-20260709T105056Z,silver,osf_flag binary flag validation,BLOCKING,PASS,0 or 1,"0, 1",0,,2026-07-09T10:50:56+00:00,0,0
+SILVER_BINARY_RNF_FLAG,RUN-20260709T105056Z,silver,rnf_flag binary flag validation,BLOCKING,PASS,0 or 1,"0, 1",0,,2026-07-09T10:50:56+00:00,0,0
+GOLD_MART_PRODUCTION_OVERVIEW_AVAILABLE,RUN-20260709T105056Z,gold,mart_production_overview availability check,BLOCKING,PASS,non-empty mart,1 rows,0,,2026-07-09T10:50:56+00:00,0,0
+GOLD_MART_PRODUCT_TYPE_PERFORMANCE_AVAILABLE,RUN-20260709T105056Z,gold,mart_product_type_performance availability check,BLOCKING,PASS,non-empty mart,3 rows,0,,2026-07-09T10:50:56+00:00,0,0
+GOLD_MART_FAILURE_MODE_ANALYSIS_AVAILABLE,RUN-20260709T105056Z,gold,mart_failure_mode_analysis availability check,BLOCKING,PASS,non-empty mart,5 rows,0,,2026-07-09T10:50:56+00:00,0,0
+GOLD_MART_SENSOR_CONDITION_SUMMARY_AVAILABLE,RUN-20260709T105056Z,gold,mart_sensor_condition_summary availability check,BLOCKING,PASS,non-empty mart,4 rows,0,,2026-07-09T10:50:56+00:00,0,0
+GOLD_MART_OPERATING_RISK_PROFILE_AVAILABLE,RUN-20260709T105056Z,gold,mart_operating_risk_profile availability check,BLOCKING,PASS,non-empty mart,12 rows,0,,2026-07-09T10:50:56+00:00,0,0
+GOLD_MART_PIPELINE_HEALTH_AVAILABLE,RUN-20260709T105056Z,gold,mart_pipeline_health availability check,BLOCKING,PASS,non-empty mart,1 rows,0,,2026-07-09T10:50:56+00:00,0,0
+GOLD_MART_DATA_QUALITY_SCORECARD_AVAILABLE,RUN-20260709T105056Z,gold,mart_data_quality_scorecard availability check,BLOCKING,PASS,non-empty mart,31 rows,0,,2026-07-09T10:50:56+00:00,0,0
+GOLD_SOURCE_TO_OVERVIEW_RECONCILIATION,RUN-20260709T105056Z,gold,Silver to production overview row reconciliation,BLOCKING,PASS,10000,10000,0,,2026-07-09T10:50:56+00:00,0,0

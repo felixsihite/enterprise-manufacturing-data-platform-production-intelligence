@@ -1,0 +1,5 @@
+operating_risk_band,observations,machine_failure_count,avg_air_temperature_k,avg_process_temperature_k,avg_temperature_difference_k,avg_rotational_speed_rpm,avg_torque_nm,avg_tool_wear_min,twf_count,hdf_count,pwf_count,osf_count,rnf_count,machine_failure_rate_pct
+Elevated Risk,269,238,301.025,310.359,9.334,1397.717,53.25,143.963,43,99,59,47,5,88.4758
+High Risk,58,58,300.414,310.171,9.757,1380.241,56.676,205.138,2,11,10,49,0,100.0
+Low Risk,8170,7,299.973,309.995,10.022,1559.112,38.176,98.8,0,0,0,0,0,0.0857
+Moderate Risk,1503,36,299.978,309.993,10.015,1459.599,46.815,147.497,1,5,26,2,14,2.3952

@@ -1,0 +1,6 @@
+failure_mode_code,failure_mode_name,business_definition,flag_column,failure_mode_count,failure_mode_rate_pct,linked_machine_failure_count,avg_tool_wear_min,avg_torque_nm,avg_rotational_speed_rpm
+HDF,Heat Dissipation Failure,Failure associated with low temperature delta and low speed.,hdf_flag,115,1.15,115,107.191,53.167,1337.261
+OSF,Overstrain Failure,Failure associated with tool wear and torque overstrain.,osf_flag,98,0.98,98,207.694,58.37,1350.327
+PWF,Power Failure,Failure associated with abnormal mechanical power demand.,pwf_flag,95,0.95,95,101.884,48.515,1763.968
+TWF,Tool Wear Failure,Failure associated with tool wear threshold behavior.,twf_flag,46,0.46,46,216.37,37.837,1566.174
+RNF,Random Failure,Random failure indicator provided by the source dataset.,rnf_flag,19,0.19,1,124.474,43.674,1485.0

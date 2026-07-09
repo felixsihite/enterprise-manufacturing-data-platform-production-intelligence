@@ -1,0 +1,2 @@
+pipeline_run_id,pipeline_status,started_at_utc,ended_at_utc,duration_seconds,total_records_ingested,records_processed,records_rejected,data_quality_score,failed_validation_count,advisory_warning_count,source_to_target_reconciliation,latest_successful_batch,data_freshness_status
+RUN-20260709T105056Z,success,2026-07-09T10:50:56+00:00,2026-07-09T10:50:56+00:00,0.424,10000,10000,0,100.0,0,1,pass,RUN-20260709T105056Z-UDI-07501-10000,current_batch_loaded

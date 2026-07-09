@@ -4,11 +4,11 @@
 
 | Metric | Value |
 |---|---:|
-| Pipeline run ID | RUN-20260709T100119Z |
+| Pipeline run ID | RUN-20260709T102546Z |
 | Status | success |
-| Started at UTC | 2026-07-09T10:01:19+00:00 |
-| Ended at UTC | 2026-07-09T10:01:20+00:00 |
-| Duration seconds | 0.364 |
+| Started at UTC | 2026-07-09T10:25:46+00:00 |
+| Ended at UTC | 2026-07-09T10:25:47+00:00 |
+| Duration seconds | 0.43 |
 | Records ingested | 10,000 |
 | Records processed | 10,000 |
 | Records rejected | 0 |

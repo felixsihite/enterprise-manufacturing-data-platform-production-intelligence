@@ -4,11 +4,22 @@ Enterprise-grade Data Engineering portfolio project for governed manufacturing a
 
 Live dashboard: [https://enterprise-manufacturing-data-platform-appuction-intelligence.streamlit.app/](https://enterprise-manufacturing-data-platform-appuction-intelligence.streamlit.app/)
 
+Repository: [felixsihite/enterprise-manufacturing-data-platform-production-intelligence](https://github.com/felixsihite/enterprise-manufacturing-data-platform-production-intelligence)
+
 ## Executive Summary
 
 This project builds an end-to-end manufacturing data platform that ingests the AI4I 2020 predictive maintenance dataset, validates raw production sensor records, transforms them into bronze, silver, and gold data layers, loads a DuckDB analytical warehouse, and serves a Streamlit monitoring dashboard.
 
 The implementation is intentionally positioned as a serious Data Engineering case study: reproducible batch ingestion, automated data quality controls, SQL warehouse assets, dimensional/fact modeling, pipeline observability, and curated marts for downstream analytics.
+## Portfolio Quality Gate
+
+| Gate | Command / Evidence |
+|---|---|
+| Pipeline execution | `python -m src.pipeline` |
+| Automated tests | `pytest` |
+| SQL warehouse checks | `python scripts/run_sql_smoke_check.py` |
+| CI workflow | `.github/workflows/ci.yml` |
+| Reviewer brief | `docs/reviewer_brief.md` |
 
 ## Tools & Technologies
 
@@ -336,7 +347,10 @@ docs/
   architecture.md
   data_dictionary.md
   data_quality_rules.md
+  reviewer_brief.md
   runbook.md
+.github/workflows/
+  ci.yml
 tests/
 outputs/
   reports/

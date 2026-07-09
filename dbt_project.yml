@@ -1,0 +1,13 @@
+name: enterprise_manufacturing_data_platform
+version: "1.0.0"
+config-version: 2
+
+profile: enterprise_manufacturing_data_platform
+
+model-paths: ["dbt/models"]
+test-paths: ["dbt/tests"]
+docs-paths: ["dbt/docs"]
+
+models:
+  enterprise_manufacturing_data_platform:
+    +materialized: table

@@ -1,0 +1,25 @@
+[project]
+name = "enterprise-manufacturing-data-platform"
+version = "1.0.0"
+description = "Enterprise Manufacturing Data Platform and Production Intelligence portfolio project."
+requires-python = ">=3.13,<3.14"
+readme = "README.md"
+dependencies = [
+    "pandas>=2.2.3",
+    "numpy>=2.2.2",
+    "duckdb>=1.5.3",
+    "streamlit>=1.54.0",
+    "plotly>=6.5.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.0.2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"

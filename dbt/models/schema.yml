@@ -1,0 +1,39 @@
+version: 2
+
+models:
+  - name: fact_machine_observation
+    description: dbt-facing model over the DuckDB machine observation fact table.
+    columns:
+      - name: production_record_id
+        tests:
+          - not_null
+          - unique
+      - name: product_id
+        tests:
+          - not_null
+      - name: machine_failure_flag
+        tests:
+          - not_null
+
+  - name: fact_data_quality_check
+    description: dbt-facing model over the persisted data quality check fact table.
+    columns:
+      - name: check_id
+        tests:
+          - not_null
+      - name: status
+        tests:
+          - not_null
+
+  - name: mart_product_type_performance
+    description: Product quality segment performance mart for production intelligence.
+    columns:
+      - name: product_quality_type
+        tests:
+          - not_null
+      - name: observations
+        tests:
+          - not_null
+      - name: machine_failure_rate_pct
+        tests:
+          - not_null

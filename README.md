@@ -2,6 +2,8 @@
 
 Enterprise-grade Data Engineering portfolio project for governed manufacturing analytics, production intelligence, and predictive maintenance readiness.
 
+Live dashboard: [https://enterprise-manufacturing-data-platform-appuction-intelligence.streamlit.app/](https://enterprise-manufacturing-data-platform-appuction-intelligence.streamlit.app/)
+
 ## Executive Summary
 
 This project builds an end-to-end manufacturing data platform that ingests the AI4I 2020 predictive maintenance dataset, validates raw production sensor records, transforms them into bronze, silver, and gold data layers, loads a DuckDB analytical warehouse, and serves a Streamlit monitoring dashboard.
@@ -301,8 +303,7 @@ Streamlit Community Cloud configuration:
 Live dashboard URL:
 
 ```text
-Add the Streamlit Cloud URL here after deployment, for example:
-https://enterprise-manufacturing-intelligence.streamlit.app
+https://enterprise-manufacturing-data-platform-appuction-intelligence.streamlit.app/
 ```
 
 The Streamlit app can bootstrap dashboard outputs from `data/raw/ai4i2020.csv` when generated marts are not present in a fresh cloud environment.
